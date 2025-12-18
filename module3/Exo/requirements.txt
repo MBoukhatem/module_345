@@ -1,0 +1,18 @@
+# LangChain dependencies pour RAG
+langchain>=0.1.0
+langchain-community>=0.1.0
+langchain-core>=0.1.0
+langchain-ollama>=0.1.0
+
+# ChromaDB pour base vectorielle
+chromadb>=0.4.0
+
+# Dependencies pour le traitement de texte
+sentence-transformers>=2.2.0
+
+# PDF processing
+PyPDF2>=3.0.0
+
+# Autres dépendances
+requests>=2.31.0
+python-dotenv>=1.0.0

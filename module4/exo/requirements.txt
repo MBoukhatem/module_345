@@ -1,0 +1,10 @@
+# Dépendances pour les laboratoires du Module 4
+
+# Labo 2 - API requests
+requests==2.31.0
+
+# Labo 3 - Gestion de données
+python-dotenv==1.0.0
+
+# Labo 5 - Gestion d'erreurs et retry
+tenacity==8.2.3

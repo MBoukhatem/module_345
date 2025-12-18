@@ -1,0 +1,22 @@
+# Fichiers à ne pas partager
+.env
+SETUP.md
+labo2_simulation.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+env/
+venv/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
