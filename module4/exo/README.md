@@ -687,41 +687,8 @@ Test: '   Lyon   ' → ✅ VALIDE : 'Lyon'
 
 ---
 
-## 📝 Rendu Final
-
-Le document de rendu final se trouve dans [rendu.md](rendu.md) et contient :
-- Les captures d'écran de chaque laboratoire
-- Le code commenté
-- Les explications détaillées
-- Les résultats obtenus
-
----
-
 ## 📚 Ressources
 
 - [context/cours.md](../context/cours.md) - Notes de cours complètes
 - [context/lab.md](../context/lab.md) - Instructions détaillées des laboratoires
 
----
-
-## 🎓 Critères d'évaluation
-
-| Critère | Points |
-|---------|--------|
-| Compréhension du concept d'outils / function calling | 2 |
-| Intégration d'une API réelle | 4 |
-| Décision dynamique entre plusieurs outils | 4 |
-| Sortie structurée (JSON valide) | 3 |
-| Gestion d'erreurs et fallback | 3 |
-| Qualité du code et clarté du rendu | 3 |
-| **Bonus** : Interface Streamlit ou API REST | +1 |
-
-**Total** : 20 points (+ bonus)
-
----
-
-## 📅 Date limite de rendu
-
-**Dimanche 23h59**
-
-Format : `Module4_NomPrenom.pdf`

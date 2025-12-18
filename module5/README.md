@@ -12,7 +12,6 @@ module5/
 ├── labo3.py          # Plan-and-Execute avec LLM ✅
 ├── labo4.py          # Pipeline Automatisé avec LLM ✅
 ├── labo5.py          # Graph-Based Reasoning ✅
-├── rendu.md          # Document de livrables complet
 ├── requirements.txt  # Dépendances Python
 └── README.md         # Ce fichier
 ```
@@ -163,17 +162,6 @@ python3 labo5.py
 
 ---
 
-## 📊 Livrables
-
-Tous les résultats, captures et analyses complètes sont documentés dans le fichier [rendu.md](rendu.md).
-
-Le document contient:
-- Captures d'exécution pour chaque labo
-- Analyses comparatives avant/après
-- Explications détaillées des patterns
-- Cas d'usage pratiques
-- Comparaisons entre les différentes techniques
-
 ## 💡 Architecture technique
 
 ### Utilisation d'Ollama
@@ -316,7 +304,3 @@ C'est normal si votre système a moins de 2.3 GB de RAM disponible:
 3. ✅ Utiliser **Plan-and-Execute** pour décomposer des tâches complexes
 4. ✅ Créer des **pipelines automatisés** avec des chaînes LLM
 5. ✅ Construire des **graphes de raisonnement** pour des flux complexes
-
-## 📌 Date de réalisation
-
-18 décembre 2024

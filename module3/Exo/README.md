@@ -37,8 +37,6 @@ Exo/
 ├── Labo 7 - Anti-Hallucinations
 │   └── labo7_anti_hallucinations.py  # Ancrage, Citations, Vérification
 │
-├── resultats/                         # Résultats JSON de chaque labo
-├── rendu.md                           # Rapport final complet
 ├── requirements.txt                   # Dépendances Python
 └── README.md                          # Ce fichier
 ```
@@ -96,9 +94,7 @@ python main.py
 ```
 
 **Résultats :**
-- `resultats/resultat_sans_rag.json`
-- `resultats/resultat_avec_rag.json`
-- `resultats/comparaison.json`
+Comparaison entre LLM sans RAG et LLM avec RAG.
 
 ---
 
@@ -111,7 +107,7 @@ python labo2_embeddings.py
 ```
 
 **Résultats :**
-- `resultats/labo2_embeddings.json`
+Compréhension des embeddings et similarité cosinus.
 
 ⚠️ **Note :** Ce labo est simulé (pas besoin d'Ollama)
 
@@ -126,8 +122,7 @@ python labo3_chunking_indexation.py
 ```
 
 **Résultats :**
-- `resultats/labo3_chunking.json`
-- 7 chunks créés (500 chars, overlap 100)
+7 chunks créés (500 chars, overlap 100)
 
 ---
 
@@ -140,8 +135,7 @@ python labo4_rag_agent.py
 ```
 
 **Résultats :**
-- `resultats/labo4_rag_agent.json`
-- Réponse avec citations des sources
+Réponse avec citations des sources
 
 ⚠️ **Prérequis :** Ollama doit tourner (`ollama serve`)
 
@@ -156,8 +150,7 @@ python labo5_evaluation.py
 ```
 
 **Résultats :**
-- `resultats/labo5_evaluation.json`
-- Score : 5.0/5 (100% sur tous les critères)
+Score : 5.0/5 (100% sur tous les critères)
 
 ---
 
@@ -175,8 +168,7 @@ python labo6_rag_avance.py
 - Recherche Hybride (vectorielle 70% + BM25 30%)
 
 **Résultats :**
-- `resultats/labo6_rag_avance.json`
-- Amélioration : +35% sur le score du chunk pertinent
+Amélioration : +35% sur le score du chunk pertinent
 
 ---
 
@@ -194,18 +186,7 @@ python labo7_anti_hallucinations.py
 - Vérification croisée : Détection post-génération
 
 **Résultats :**
-- `resultats/labo7_anti_hallucinations.json`
-- Réduction hallucinations : 100% → 0%
-
----
-
-## 📊 Rapport Final
-
-Tous les résultats sont documentés dans **[rendu.md](rendu.md)** avec :
-- Méthodologie de chaque labo
-- Résultats détaillés
-- Tableaux comparatifs
-- Analyses et conclusions
+Réduction hallucinations : 100% → 0%
 
 ---
 
@@ -287,16 +268,4 @@ pip install -r requirements.txt
 
 ---
 
-## 📝 Pour le Rendu
-
-Utilise le fichier **[rendu.md](rendu.md)** qui contient :
-- Les 7 labos documentés
-- Tous les tableaux de résultats
-- Les analyses et conclusions
-- Les comparaisons avant/après
-
-**Note finale espérée :** 🌟🌟🌟🌟🌟 (20/20)
-
----
-
-C'est tout ! 🎉 Bon courage pour ta soutenance ! 🚀
+C'est tout ! 🎉
