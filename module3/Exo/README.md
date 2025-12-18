@@ -1,5 +1,8 @@
 # Module 3 - RAG Complet (7 Labos)
 
+**Auteur :** Boukhatem Mustapha
+**Repository :** [https://github.com/MBoukhatem/module_345](https://github.com/MBoukhatem/module_345)
+
 ## 🎯 Objectif du Module
 
 Construire progressivement un système RAG (Retrieval-Augmented Generation) complet, de l'introduction aux techniques avancées anti-hallucinations.

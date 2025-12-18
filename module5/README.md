@@ -1,5 +1,8 @@
 # Module 5 : Techniques de Prompting Avancées pour Agents IA
 
+**Auteur :** Boukhatem Mustapha
+**Repository :** [https://github.com/MBoukhatem/module_345](https://github.com/MBoukhatem/module_345)
+
 Ce module contient 5 laboratoires pratiques pour maîtriser les techniques de prompting avancées et les patterns d'agents IA avec des LLMs.
 
 ## 📁 Structure du projet

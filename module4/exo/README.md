@@ -1,5 +1,8 @@
 # Module 4 - Les Agents Utilisateurs d'Outils
 
+**Auteur :** Boukhatem Mustapha
+**Repository :** [https://github.com/MBoukhatem/module_345](https://github.com/MBoukhatem/module_345)
+
 ## 📋 Sommaire des Laboratoires
 
 Ce dossier contient les 5 laboratoires pratiques du Module 4 sur les agents utilisateurs d'outils.
